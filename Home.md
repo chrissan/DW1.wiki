@@ -1,6 +1,6 @@
 ## Propiedades del Objeto Window
 
-A continuación se en listan las propiedades del objeto Window.
+A continuación se enlistan las propiedades del objeto Window.
 
 |Property | Use | 
 |----|----|
