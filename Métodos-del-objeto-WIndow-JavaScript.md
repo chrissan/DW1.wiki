@@ -1,3 +1,7 @@
+## Métodos del Objeto Window
+
+A continuación se enlistan los métodos del objeto Window.
+
 | Método | Use |
 |----|----|
 |alert()| Displays an alert box with a message and an OK button|
